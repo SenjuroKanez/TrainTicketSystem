@@ -40,7 +40,10 @@
 				"main.exe"
 			],
 			"isBackground": false,
-			"group": "build"
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
 		}
 	]
 }

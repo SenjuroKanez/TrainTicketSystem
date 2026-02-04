@@ -86,7 +86,7 @@ bool TrainTicketSystem::login() {
             }
         }
         
-        if (username == "Taha" && password == "123") {
+        if (username == "Mohsin" && password == "123") {
             currentUser = username;
             console.showLoading("Login Successful");
             manager.pushHistory(0, "User logged in");
