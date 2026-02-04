@@ -49,7 +49,7 @@ To run this project, you need the **MinGW GNU Compiler Chain** (GCC/G++) install
 
 1. **Clone the Repository:**
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/SenjuroKanez/TrainTicketSystem.git
 
 ```
 
