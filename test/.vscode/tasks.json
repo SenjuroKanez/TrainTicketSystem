@@ -1,0 +1,46 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build All",
+			"type": "shell",
+			"command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"main.cpp",
+				"ConsoleHelper.cpp",
+				"TicketManager.cpp",
+				"TrainTicketSystem.cpp",
+				"TicketNode.cpp",
+				"QueueNode.cpp",
+				"HistoryNode.cpp",
+				"-o",
+				"main.exe"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Build Train Ticket System",
+			"type": "shell",
+			"command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+			"args": [
+				"-std=c++14",
+				"-fdiagnostics-color=always",
+				"-g",
+				"main.cpp",
+				"ConsoleHelper.cpp",
+				"TicketManager.cpp",
+				"TrainTicketSystem.cpp",
+				"TicketNode.cpp",
+				"QueueNode.cpp",
+				"HistoryNode.cpp",
+				"-o",
+				"main.exe"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
