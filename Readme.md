@@ -58,6 +58,12 @@ git clone <your-repo-link>
 * Launch VS Code.
 * Go to `File > Open Folder...` and select the project directory.
 
+    **OR**
+
+```
+cd TrainTicketSystem
+.\main.exe
+```
 
 
 ### Running the Project
